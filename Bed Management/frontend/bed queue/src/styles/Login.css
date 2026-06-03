@@ -1,0 +1,12 @@
+.login-container {
+  width: 350px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-container input,
+.login-container button {
+  padding: 10px;
+}
